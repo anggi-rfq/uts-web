@@ -1,0 +1,57 @@
+body {
+        background-color: #f7f9fc;
+      }
+      .main-wrapper {
+        display: flex;
+        min-height: 100vh;
+      }
+      .sidebar {
+        background-color: #1a437f;
+        color: white;
+        min-width: 280px;
+        position: sticky;
+        top: 0;
+        padding: 0;
+      }
+      .sidebar-header {
+        padding: 1.5rem 1rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+      .sidebar-menu .nav-link {
+        color: rgba(255, 255, 255, 0.8);
+        padding: 10px 15px;
+        display: flex;
+        align-items: center;
+      }
+      .sidebar-menu .nav-link:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+        color: white;
+        border-radius: 5px;
+      }
+      .sidebar-menu .nav-link.active {
+        background-color: #ffffff;
+        color: #1a437f;
+        border-radius: 5px;
+        font-weight: bold;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+      .content-area {
+        flex-grow: 1;
+        padding: 2rem;
+      }
+      .card-service {
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+        transition: transform 0.2s;
+        border-radius: 10px;
+        height: 100%;
+      }
+      .card-service:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+      .card-icon {
+        width: 80px;
+        height: 80px;
+        margin: 0 auto 10px;
+        display: block;
+      }

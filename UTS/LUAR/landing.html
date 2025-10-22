@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <style>
+      body {
+        background-color: #1a437f;
+      }
+      .card {
+        transition: transform 0.3s, box-shadow 0.3s;
+        border: none;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+      }
+      .card-body {
+        padding: 1.5rem;
+      }
+      .card-text {
+        font-size: 0.9rem;
+        color: #1a437f;
+      }
+      .rounded-circle {
+        object-fit: cover;
+      }
+
+      .content-main {
+        display: flex;
+        align-items: stretch;
+      }
+      .menu-grid-wrapper {
+        height: 100%;
+        background-color: #1a437f;
+        border-radius: 10px;
+        padding: 1rem;
+      }
+      .image-banner {
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+      .image-banner img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .navbar-nav .nav-link {
+        font-weight: 500;
+        transition: color 0.3s;
+      }
+      .navbar-nav .nav-link:hover {
+        color: #cce5ff !important;
+      }
+
+      @media (max-width: 991.98px) {
+        .navbar-collapse {
+          background-color: rgba(255, 255, 255, 0.95);
+          border-radius: 10px;
+          margin-top: 10px;
+          padding: 15px;
+        }
+        .navbar-nav .nav-link {
+          color: #1a437f !important;
+          text-align: center;
+          padding: 10px 0;
+          border-bottom: 1px solid rgba(26, 67, 127, 0.1);
+        }
+        .navbar-nav .nav-link:last-child {
+          border-bottom: none;
+        }
+        .navbar-nav .nav-link:hover {
+          color: #0d6efd !important;
+          background-color: rgba(13, 110, 253, 0.1);
+          border-radius: 5px;
+        }
+        .content-main {
+          flex-direction: column;
+        }
+        .image-banner {
+          order: -1;
+          margin-bottom: 1.5rem;
+          height: 300px;
+        }
+        .menu-grid-wrapper {
+          padding: 0;
+          background-color: transparent;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header
+      class="navbar navbar-expand-lg navbar-dark"
+      style="background-color: #1a437f"
+    >
+      <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center" href="landing.html">
+          <img
+            src="../resource/uin2.png"
+            alt="DISDUKCAPIL Logo"
+            height="60"
+            class="d-inline-block align-text-top me-2"
+          />
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link text-white me-3" href="landing.html">Beranda</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white me-3" href="profile.html"
+                >Profile</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white me-3" href="galeri.html">Galeri</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white me-3" href="progres.html"
+                >Progress</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white me-3" href="kontak.html">Kontak</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <div class="container mt-4">
+      <div class="row content-main">
+        <div class="col-lg-6 col-md-6 mb-4">
+          <div class="menu-grid-wrapper">
+            <div class="row">
+              <div class="col-md-6 mb-4">
+                <a href="../login.html" class="text-decoration-none text-dark d-block">
+                  <div class="card text-center">
+                    <div class="card-body">
+                      <img
+                        src="../resource/ktp.png"
+                        class=" mb-3"
+                        alt="Pengambilan KTP"
+                        style=" height: 80px"
+                      />
+                      <p class="card-text fw-bold">PENGAMBILAN KTP</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 mb-4">
+                <a href="../login.html" class="text-decoration-none text-dark d-block">
+                  <div class="card text-center">
+                    <div class="card-body">
+                      <img
+                        src="../resource/akta.png"
+                        class=" mb-3"
+                        alt="akta kelahiran"
+                        style=" height: 80px"
+                      />
+                      <p class="card-text fw-bold">AKTA KELAHIRAN</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 mb-4">
+                <a href="../login.html" class="text-decoration-none text-dark d-block">
+                  <div class="card text-center">
+                    <div class="card-body">
+                      <img
+                        src="../resource/ganti.png"
+                        class=" mb-3"
+                        alt="perubahan_data"
+                        style=" height: 100px"
+                      />
+                      <p class="card-text fw-bold">PERUBAHAN DATA</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 mb-4">
+                <a href="../login.html" class="text-decoration-none text-dark d-block">
+                  <div class="card text-center">
+                    <div class="card-body">
+                      <img
+                        src="../resource/kk.png"
+                        class=" mb-3"
+                        alt="cetak_kk"
+                        style=" height: 80px"
+                      />
+                      <p class="card-text fw-bold">CETAK KARTU KELUARGA</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 mb-4">
+                <a href="../login.html" class="text-decoration-none text-dark d-block">
+                  <div class="card text-center">
+                    <div class="card-body">
+                      <img
+                        src="../resource/pindah.png"
+                        class=" mb-3"
+                        alt="surat datang"
+                        style=" height: 80px"
+                      />
+                      <p class="card-text fw-bold">SURAT PINDAH DATANG</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 mb-4">
+                <a href="../login.html" class="text-decoration-none text-dark d-block">
+                  <div class="card text-center">
+                    <div class="card-body">
+                      <img
+                        src="../resource/pindah2.png"
+                        class=" mb-3"
+                        alt="surat keluar"
+                        style=" height: 80px"
+                      />
+                      <p class="card-text fw-bold">SURAT PINDAH KELUAR</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 col-md-6 mb-4 image-banner">
+          <img
+            src="../resource/rektorat.jpg"
+            alt="Banner Rektorat"
+            class="img-fluid"
+          />
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

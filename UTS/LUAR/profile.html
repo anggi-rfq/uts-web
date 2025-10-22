@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile - DISDUKCAPIL</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <style>
+      /* Warna Latar Belakang Hero Section (Biru tua) */
+      .hero-section {
+        background-color: #4a548c; /* Warna biru gelap yang mendekati gambar */
+        color: white;
+        padding: 5rem 0;
+        position: relative;
+        /* Untuk menambahkan pola abstrak seperti di gambar, jika ada background image: */
+        background-image: url("path/to/abstract_bg.png"); /* Ganti dengan path gambar pola jika ada */
+        background-size: cover;
+        background-position: center;
+      }
+
+      /* Warna Latar Belakang Header (Biru Tua) */
+      .navbar {
+        background-color: #1a437f;
+      }
+
+      /* Gaya Khusus untuk Judul Konten (Motto, Visi, Misi) */
+      .content-title {
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: #333;
+        margin-bottom: 0.5rem;
+      }
+
+      /* Border bawah untuk memisahkan bagian-bagian (Motto, Visi, Misi) */
+      .content-section {
+        border-bottom: 1px solid #ddd;
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+      }
+
+      .breadcrumb-text a,
+      .breadcrumb-text span {
+        color: white !important;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container-fluid container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img
+            src="../resource/uin2.png"
+            alt="DISDUKCAPIL Logo"
+            height="60"
+            class="d-inline-block align-text-top me-2"
+          />
+        </a>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link text-white me-3" href="#">Beranda</a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link text-white me-3 active"
+                aria-current="page"
+                href="#"
+                >Profile</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white me-3" href="#">Galeri</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white me-3" href="#">Progress</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white me-3" href="#">Kontak</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="hero-section">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center">
+          <h1 class="display-5 fw-bold">Profile</h1>
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-0 breadcrumb-text">
+              <li class="breadcrumb-item">
+                <a class="text-decoration-none" href="landing.html">Home</a>
+              </li>
+              <li class="breadcrumb-item active text-white" aria-current="page">
+                Profile
+              </li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <div class="container my-5">
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="content-section">
+            <h2 class="content-title">Motto</h2>
+            <p class="text-muted">
+              Melayani dengan hati, sepenuh hati, dengan hati-hati dan tidak
+              sesuka hati
+            </p>
+          </div>
+
+          <div class="content-section">
+            <h2 class="content-title">Visi</h2>
+            <p class="text-muted">
+              Mewujudkan masyarakat kota dunia sumber dan smart city, dengan
+              imunitas kota yang kuat untuk semua
+            </p>
+          </div>
+
+          <div class="content-section">
+            <h2 class="content-title">Misi</h2>
+            <ul class="list-unstyled text-muted">
+              <li>
+                * Revolusi SDM dan percepatan reformasi birokrasi menuju SDM
+                kota yang unggul dengan pelayanan publik kelas dunia bersih dan
+                inklusif korupsi.
+              </li>
+              <li>
+                * Rekonstruksi kesehatan, ekonomi, sosial, dan budaya menuju
+                masyarakat sejahtera dengan imunitas ekonomi dan kesehatan yang
+                kuat untuk semua.
+              </li>
+            </ul>
+          </div>
+
+          <div class="content-section border-bottom-0">
+            <h2 class="content-title">Pengumuman</h2>
+            <p class="text-muted">
+              Blangko KTP Hari ini: <br />
+              TERSEDIA
+            </p>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <h2 class="content-title">Struktur Organisasi</h2>
+          <div class="p-3 bg-white rounded shadow-sm">
+            <img
+              src="path/to/struktur_organisasi.jpg"
+              alt="Struktur Organisasi"
+              class="img-fluid"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
